@@ -1,1 +1,1 @@
-Welcome to the openSPM wiki!
+[![openSPM Logo](wiki/files/openSPM.png)](Home)

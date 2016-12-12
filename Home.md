@@ -2,7 +2,7 @@
 
 ## Introduction
 
-![Introduction](wiki/files/home/PowerPoint Slides/Slide3.png)  
+![Introduction](wiki/files/home/PowerPoint Slides/Slide3.PNG)  
 ![Introduction](wiki/files/home/PowerPoint Slides/Slide4.png)  
 ![Introduction](wiki/files/home/PowerPoint Slides/Slide5.png)  
 ![Introduction](wiki/files/home/PowerPoint Slides/Slide6.png)  
